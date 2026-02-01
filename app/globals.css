@@ -1,47 +1,70 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #000000;
-  --color-foreground: #ffffff;
-  
-  /* Neon Accents */
-  --color-neon-green: #39FF14;
-  --color-neon-blue: #00FFFF;
-  --color-dark-card: #111111;
+  --color-background: #0B0B0F;
+  /* Dark Charcoal */
+  --color-foreground: #FFFFFF;
 
-  /* Hard Shadows */
-  --shadow-neo: 4px 4px 0px 0px #ffffff;
-  --shadow-neo-sm: 2px 2px 0px 0px #ffffff;
-  --shadow-neo-green: 4px 4px 0px 0px #39FF14;
-  --shadow-neo-blue: 4px 4px 0px 0px #00FFFF;
-  
-  /* Borders */
-  --border-width-3: 3px;
+  /* Strict Palette */
+  --color-brand-primary: #8B5CF6;
+  /* Neon Purple */
+  --color-brand-secondary: #22D3EE;
+  /* Electric Blue */
+  --color-brand-dark: #000000;
+  /* Pure Black */
+  --color-card-bg: #111827;
+  /* Dark Grey */
+  --color-card-border: #1F2933;
+  --color-text-secondary: #A1A1AA;
+
+  /* Gradients */
+  --image-gradient-main: linear-gradient(to right, #8B5CF6, #22D3EE);
+
+  /* Glows */
+  --shadow-glow-purple: 0 0 20px rgba(139, 92, 246, 0.6);
+  --shadow-glow-blue: 0 0 20px rgba(34, 211, 238, 0.6);
 }
 
 :root {
-  --background: #000000;
+  --background: #020617;
   --foreground: #ffffff;
 }
 
 body {
   background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-  overflow-x: hidden; /* Prevent horizontal scroll from some animations */
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
 }
 
-/* Custom Scrollbar for sleek look */
+/* Custom Scrollbar */
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 8px;
 }
+
 ::-webkit-scrollbar-track {
-  background: #111;
+  background: #020617;
 }
+
 ::-webkit-scrollbar-thumb {
-  background: #333;
-  border: 1px solid #000;
+  background: #1e293b;
+  border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: #334155;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
 }

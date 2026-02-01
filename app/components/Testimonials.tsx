@@ -21,27 +21,35 @@ const reviews = [
 
 export default function Testimonials() {
     return (
-        <section id="testimonials" className="py-20 bg-neon-blue border-b-2 border-white">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <h2 className="text-4xl md:text-5xl font-black text-black uppercase text-center mb-16 tracking-tight drop-shadow-[2px_2px_0px_rgba(255,255,255,1)]">
-                    Client <span className="text-white">Love</span>
+        <section id="testimonials" className="py-24 bg-brand-dark relative overflow-hidden">
+            {/* Background decoration */}
+            <div className="absolute top-0 right-0 w-64 h-64 bg-brand-blue/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <h2 className="text-4xl md:text-5xl font-bold text-white text-center mb-16 tracking-tight">
+                    Client <span className="text-brand-green">Love</span>
                 </h2>
 
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     {reviews.map((review, index) => (
                         <div
                             key={index}
-                            className="bg-black border-2 border-white p-8 shadow-neo hover:shadow-neo-hover hover:-translate-y-1 transition-all"
+                            className="bg-white/5 border border-white/10 p-8 rounded-2xl hover:bg-white/10 transition-all"
                         >
-                            <div className="flex text-neon-green mb-4">
+                            <div className="flex text-yellow-500 mb-4">
                                 {[...Array(review.rating)].map((_, i) => (
-                                    <span key={i} className="text-2xl">★</span>
+                                    <span key={i} className="text-xl">★</span>
                                 ))}
                             </div>
-                            <p className="text-lg text-white font-bold mb-6">"{review.text}"</p>
-                            <div className="border-t-2 border-white/20 pt-4">
-                                <p className="font-black text-white uppercase">{review.name}</p>
-                                <p className="text-gray-400 text-sm font-bold uppercase">{review.role}</p>
+                            <p className="text-lg text-gray-200 font-medium mb-6 leading-relaxed">"{review.text}"</p>
+                            <div className="flex items-center gap-4 pt-4 border-t border-white/10">
+                                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-brand-blue to-brand-purple flex items-center justify-center text-white font-bold text-sm">
+                                    {review.name.charAt(0)}
+                                </div>
+                                <div>
+                                    <p className="font-bold text-white text-sm">{review.name}</p>
+                                    <p className="text-gray-500 text-xs uppercase tracking-wide">{review.role}</p>
+                                </div>
                             </div>
                         </div>
                     ))}
