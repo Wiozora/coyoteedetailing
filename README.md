@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Coyotee Detailing
 
-## Getting Started
+The website for **Coyotee Detailing**, a mobile car detailing service in Dallas, Frisco, and McKinney. We come to you — the site presents the services, pricing, gallery, and FAQ, and routes visitors to book.
 
-First, run the development server:
+## What it includes
+
+Single-page marketing site with these sections:
+
+- **Hero** — headline, call to action, booking entry point
+- **TrustBar** — credibility strip (ratings, guarantees)
+- **About** — who Coyotee Detailing is and how mobile detailing works
+- **Services** — full service menu, with a featured **System X Ceramic Coating** section (molecular-bond paint protection for gloss, hydrophobicity, and environmental resistance)
+- **Gallery** — before/after and finished-work imagery
+- **Pricing** — three packages:
+  - **Basic — $99:** exterior wash, wheel cleaning, vacuum interior, window cleaning
+  - **Standard — $189** (Most Popular): Basic plus hand wax, interior shampoo, leather conditioning, tire shine
+  - **Premium — $299:** Standard plus clay bar treatment, engine bay detail, odor removal, ceramic sealant
+- **Testimonials** — customer reviews
+- **FAQ** — common questions answered
+- **Contact** — booking/contact form
+- **Footer** — navigation, service area, contact details
+
+### Presentation
+
+Dark theme (`#0B0B0F`), Inter typeface, gradient accents, Lucide icons throughout, smooth-scroll navigation, and hover/transition micro-interactions on cards and gallery images.
+
+## Tech stack
+
+Next.js 16 (App Router) · React 19 · TypeScript 5 · Tailwind CSS v4 · lucide-react · ESLint 9
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/wizora-studio/coyoteedetailing.git
+cd coyoteedetailing
+npm install
+npm run dev     # start the dev server at http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Other scripts:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build    # production build
+npm run start    # serve the production build
+npm run lint     # lint
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project structure
 
-## Learn More
+```
+app/              # page.tsx (section composition), layout.tsx (metadata + fonts), globals.css
+app/components/   # Navbar, Hero, TrustBar, About, Services, Gallery, Pricing, FAQ, Contact, Footer, Testimonials
+public/           # static assets
+images/           # site imagery
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Deploys on Vercel. Connect the repository; every push to `main` builds and deploys automatically. No environment variables required.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by [Wizora Studio](https://wizora.studio)
